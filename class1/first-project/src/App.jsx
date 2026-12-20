@@ -1,4 +1,5 @@
 import "./App.css"
+import Welcome from "./Welcome"
 
 function App () {
   const name = "Mani"
@@ -6,11 +7,15 @@ function App () {
   const job = "Web Developer"
 
   return (
-    <div className="profile">
-      <h1>Hey there. I'm {name}</h1>
-      <h2>Welcome to my Portfilo</h2>
-      <p>I'm {age} years old</p>
-      <p>My job is {job}</p>
+    <div>
+      <div className="profile">
+        <h1>Hey there. I'm {name}</h1>
+        <p>I'm {age} years old</p>
+        <p>My job is {job}</p>
+      </div>
+      <div className="profile">
+        <Welcome/>
+      </div>
     </div>
   )
 };
