@@ -1,1 +1,1 @@
-# Reacr Basic - Pythonteek
+# React Basic - Pythonteek
