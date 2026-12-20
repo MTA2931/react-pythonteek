@@ -1,16 +1,16 @@
-import "./App.css";
-import Welcome from "./Welcome";
-import Header from "./Header";
-import About from "./About";
 
-function App () {
+import Header from './components/Header'
+import Footer from './components/Footer'
+import Home from './pages/Home'
+
+function App() {
   return (
-    <div>
-      <Header/>
-      <Welcome/>
-      <About/>
-    </div>
+    <>
+      <Header />
+      <Home />
+      <Footer />
+    </>
   )
-};
+}
 
 export default App
